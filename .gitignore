@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.sln.user
+*.suo
+*.user
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+# Dependencies
+packages/
+.nuget/
+
+# IDE
+.vscode/
+.rider/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Build output
+out/
+dist/
+
+# Project-specific
+launchSettings.json
